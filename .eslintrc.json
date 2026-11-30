@@ -45,6 +45,7 @@
     "node_modules/",
     "*.generated.ts",
     "coverage",
+    "src/dnssec-record/dnssec-record-function.ts",
     "!.projenrc.ts",
     "!projenrc/**/*.ts"
   ],
