@@ -4,6 +4,8 @@
 
 ### DnssecRecordStruct <a name="DnssecRecordStruct" id="@gemeentenijmegen/dnssec-record.DnssecRecordStruct"></a>
 
+- *Implements:* constructs.IConstruct, constructs.IDependable
+
 #### Initializers <a name="Initializers" id="@gemeentenijmegen/dnssec-record.DnssecRecordStruct.Initializer"></a>
 
 ```typescript
